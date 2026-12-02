@@ -222,7 +222,6 @@ func (p *decompressor) initialize(ifile, ofile iotype, stat chan Progress, mode 
 	p.init(ifile, ofile, stat)
 	fill(p.vocbuf[:], 0xff)
 	if mode == RC32 {
-		p.rnge = 0xffffffff
 		p.init_frequency()
 		for range 4 {
 			p.hlp <<= 8
